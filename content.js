@@ -18,6 +18,18 @@ const CONTENT = {
    --------------------------------------------------------------------- */
   news: [
     {
+        "date": "2026.10",
+        "style": "",
+        "tag": {
+            "zh": "論文發表",
+            "en": "Publication"
+        },
+        "text": {
+            "zh": "「以二氧化碳與綠氫製備電力合成永續航空燃料（e-SAF）之概念製程設計」論文發表於 Journal of CO2 Utilization 期刊（第 112 卷，文章編號 103586）。",
+            "en": "Our paper, “Conceptual process design for producing electro-sustainable aviation fuel (e-SAF) from carbon dioxide and green hydrogen,” has been published in Journal of CO2 Utilization (Volume 112, Article 103586)."
+        }
+    },
+    {
         "date": "2026.09",
         "style": "award",
         "tag": {
@@ -233,6 +245,15 @@ const CONTENT = {
               ｜ "book" 書本章節 ｜ "conf" 研討會論文
    --------------------------------------------------------------------- */
   publications: [
+    {
+        "cat": "process",
+        "type": "journal",
+        "year": "2026",
+        "authors": "Sheng-Chi Lien, Tzu-Wei Wang, Zhen-Xian Dai, Chong Wei Ong, Shu-Yu Lin, Wei-Jyun Wang*, Jeffrey Chi-Sheng Wu, Cheng-Liang Chen*.",
+        "title": "Conceptual process design for producing electro-sustainable aviation fuel (e-SAF) from carbon dioxide and green hydrogen",
+        "journal": "Journal of CO2 Utilization",
+        "detail": "2026, 112, 103586."
+    },
     {
         "cat": "process",
         "type": "journal",
