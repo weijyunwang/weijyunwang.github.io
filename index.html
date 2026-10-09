@@ -342,7 +342,7 @@ footer strong{color:rgba(255,255,255,.9);font-weight:500}
       <h3 style="font-family:'DM Serif Display',serif;font-size:1.4rem;font-weight:400;color:var(--g900);margin-bottom:.4rem" data-en="Publications" data-zh="發表論文">發表論文</h3>
       <div style="width:36px;height:3px;background:var(--g500);border-radius:2px;margin-bottom:2rem"></div>
 
-        <p style="font-size:.84rem;color:var(--tm);margin-bottom:1.25rem">Equal contribution denoted by †.</p>
+        <p style="font-size:.84rem;color:var(--tm);margin-bottom:1.25rem" data-en="Equal contribution denoted by †. Corresponding author denoted by <sup>*</sup>." data-zh="† 表示共同貢獻；<sup>*</sup> 表示通訊作者。">Equal contribution denoted by †. Corresponding author denoted by <sup>*</sup>.</p>
     <div class="fbar">
       <button class="fbtn on" onclick="fpub(event,'all')" data-en="All" data-zh="全部">全部</button>
       <button class="fbtn" onclick="fpub(event,'process')" data-en="Process Design / Techno-Economic Analysis" data-zh="製程設計 / 技術經濟分析">製程設計 / 技術經濟分析</button>
@@ -492,7 +492,8 @@ function renderStudents(){
 /* ---------- publications ---------- */
 function pubHTML(p){
   var d=p.detail?(/^[,.]/.test(p.detail)?' '+esc(p.detail):', '+esc(p.detail)):'';
-  return '<div class="pub"><span class="pa">'+esc(p.authors)+' </span>'
+  var authors=esc(p.authors).replace(/\*/g,'<sup>*</sup>');
+  return '<div class="pub"><span class="pa">'+authors+' </span>'
     +'<span class="pt">&quot;'+esc(p.title)+'&quot;</span>'
     +(p.journal?'<span class="pj"> '+esc(p.journal)+'</span>':'')+d+'</div>';
 }
